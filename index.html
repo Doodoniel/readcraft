@@ -113,19 +113,29 @@ const diary=[
 ];
 // Anchor words, sentence model, guided practice, transfer and listening.
 const unit=[
- ['tin','pan','Pat lives in a tin.','Пэт живёт в жестяной банке.','in · внутри, on · на поверхности','A pin is ___ a pan.','in','Булавка внутри сковороды.','The pan is ___ the table.','on','Сковорода стоит на столе.','The pin is in the pan.','is the pin in the pan','Где живёт Пэт и где булавка?','Pat lives in a tin. The pin is in a pan.','Pat needs a new home. He cannot live in a pan. Bring him a tin.','Что принести Пэту?'],
- ['cap','pack','Dad has a red cap.','У папы красная кепка.','I have · у меня есть, Dad has · у папы есть','Dad ___ a blue pack.','has','У папы синий рюкзак.','I ___ a red pen.','have','У меня красная ручка.','I have a cap. → Dad …','dad has a cap','Опиши две вещи папы и их цвета.','Dad has a red cap. His pack is blue.','Dad has his cap and his pen. His blue pack is still at home. Bring it to him.','Что нужно принести папе?'],
- ['frog','log','The frog is on a log.','Лягушка на бревне.','can · умеет, cannot · не умеет','The frog ___ jump.','can','Лягушка умеет прыгать.','The dog ___ swim.','cannot','Собака не умеет плавать.','The frog can jump.','can the frog jump','Что умеет лягушка? Чего не умеет собака?','The frog can jump. The dog cannot swim.','I can jump from a log. I can swim in a pond. The dog watches me.','Кто говорит?'],
- ['boat','goat','The goat is in the boat.','Коза в лодке.','under · под, in · внутри','The pie is ___ a box.','in','Пирог в коробке.','The goat is ___ a seat.','under','Коза под сиденьем.','The goat is in the boat.','is the goat in the boat','Объясни Джо, где коза и пирог.','The goat is under a seat. The pie is in a box.','The boat is ready. Bring the goat with you. Leave the pie here.','Кого взять с собой?'],
- ['book','ring','The king opens a book.','Король открывает книгу.','I look · я смотрю, he looks · он смотрит','The king ___ a bag.','opens','Король открывает сумку.','I ___ a book.','open','Я открываю книгу.','I open the bag. → He …','he opens the bag','Что король открыл? Где кольцо?','He opens a book. The ring is in a green bag.','The ring is in the bag. The note fell out of a book. Pick up the book first.','Что поднять первым?'],
- ['shell','chest','Sam has six shells.','У Сэма шесть ракушек.','one shell · одна, two shells · две','Sam has four ___.','shells','У Сэма четыре ракушки.','I have one ___.','shell','У меня одна ракушка.','I have one shell. → I have four …','i have four shells','Сколько ракушек было у Сэма? Сколько осталось и почему?','Sam had six shells. He gave two away. Now he has four.','The shell is in a red chest. Open the chest and take the shell.','Что нужно открыть?'],
- ['coin','star','The queen has a silver coin.','У королевы серебряная монета.','behind · за, under · под','The key is ___ a star.','behind','Ключ за звездой.','The coin is ___ the jar.','under','Монета под банкой.','The key is behind a star.','is the key behind a star','Что есть у королевы? Что она ищет и где?','She has a silver coin. She needs a key. It is behind a star.','Find the star first. Then give the queen the coin. Keep the key.','Что отдать королеве?']
+ ["tin", "pan", "Pat lives in a tin.", "Пэт живёт в жестяной банке.", "Pat needs a new home. He cannot live in a pan. Bring him a tin.", "Что принести Пэту?"],
+ ["cap", "pack", "Dad has a red cap.", "У папы красная кепка.", "Dad has his cap and his pen. His blue pack is still at home. Bring it to him.", "Что нужно принести папе?"],
+ ["frog", "log", "The frog is on a log.", "Лягушка на бревне.", "I can jump from a log. I can swim in a pond. The dog watches me.", "Кто говорит?"],
+ ["boat", "goat", "The goat is in the boat.", "Коза в лодке.", "The boat is ready. Bring the goat with you. Leave the pie here.", "Кого взять с собой?"],
+ ["book", "ring", "The king opens a book.", "Король открывает книгу.", "The ring is in the bag. The note fell out of a book. Pick up the book first.", "Что поднять первым?"],
+ ["shell", "chest", "Sam has six shells.", "У Сэма шесть ракушек.", "The shell is in a red chest. Open the chest and take the shell.", "Что нужно открыть?"],
+ ["coin", "star", "The queen has a silver coin.", "У королевы серебряная монета.", "Find the star first. Then give the queen the coin. Keep the key.", "Что отдать королеве?"],
 ];
 const recall=['A pin is in a ___.','Dad has a blue ___.','The frog was on a ___.','Jo has a boat and a little ___.','The green bag holds a ___.','His sister has a red ___.','The key is behind a ___.'];
-const changes=['Задай вопрос','Замени I на Dad','Задай вопрос','Задай вопрос','Замени I на He','Замени одну ракушку на четыре','Задай вопрос'];
-const changeHints=['Is the …?','Dad has …','Can the …?','Is the …?','He opens …','I have four …','Is the …?'];
+const forms=[
+ ['I ___ Pat.','am','Я Пэт.','Pat ___ an ant.','is','Пэт — муравей.','The pin is in the pan.','Is the pin in the pan?','Is the pin …?','Где булавка?','The pin …','The pin is in a pan.','Pat cannot fly.','Пэт не умеет летать.'],
+ ['You ___ here.','are','Ты здесь.','The cap and the pack ___ here.','are','Кепка и рюкзак здесь.','The pack is red.','The pack is not red.','The pack is not …','Какого цвета рюкзак?','The pack …','The pack is blue.','Is the cap red?','Кепка красная?'],
+ ['The frog ___ on a log.','is','Лягушка на бревне.','The dog ___ swim.','cannot','Собака не умеет плавать.','The frog can jump.','Can the frog jump?','Can the frog …?','Что умеет лягушка?','The frog can …','The frog can jump.','The dog cannot swim.','Собака не умеет плавать.'],
+ ['We ___ in the boat.','are','Мы в лодке.','The pie ___ in a box.','is','Пирог в коробке.','The goat is in the box.','The goat is not in the box.','The goat is not …','Где коза?','The goat …','The goat is under a seat.','Can you see the goat?','Ты видишь козу?'],
+ ['I ___ the king.','am','Я король.','The book and the bag ___ here.','are','Книга и сумка здесь.','The king can see the ring.','The king cannot see the ring.','The king cannot …','Где кольцо?','The ring …','The ring is in a green bag.','Is the ring in the bag?','Кольцо в сумке?'],
+ ['They ___ shells.','are','Это ракушки.','The chest ___ red.','is','Сундук красный.','The shells are here.','Are the shells here?','Are the shells …?','Какого цвета сундук?','The chest …','The chest is red.','I cannot open the chest.','Я не могу открыть сундук.'],
+ ['I ___ ready.','am','Я готов.','The queen ___ find the key.','can','Королева может найти ключ.','The key is behind a star.','Is the key behind a star?','Is the key …?','Где ключ?','The key …','The key is behind a star.','Can you help the queen?','Ты можешь помочь королеве?']
+];
+const beGuide='I am · he / she / it is · you / we / they are';
+const canGuide='can jump · может прыгать, cannot jump · не может прыгать';
+const models=['It is here. → Is it here?','It is here. → It is not here.','I can run. → Can I run?','It is here. → It is not here.','I can run. → I cannot run.','They are here. → Are they here?','It is here. → Is it here?'];
 function mission(l,n){
- const c=COURSE[l],d=lessons[l],a=tales[l],u=unit[l],w=u.slice(0,2).map(key=>c.words.find(row=>row[0]===key));
+ const c=COURSE[l],d=lessons[l],a=tales[l],u=unit[l],f=forms[l],w=u.slice(0,2).map(key=>c.words.find(row=>row[0]===key));
  const seq=(title,line,list,voice,word)=>{const opts=shuffleList(list);if(opts.length>1&&opts.every((v,i)=>v===list[i]))opts.push(opts.shift());return {title,line,answer:list,opts,voice,word,kind:'seq'}};
  const write=(title,line,answer,voice,hint)=>({title,line,answer:answer.toLowerCase(),voice,hint,word:WORDS[answer]?answer:null,kind:'write',opts:[]});
  const proof=(text,q,answer)=>({kind:'proof',title:'Найди улику',line:q,text,answer,voice:text,hint:'Ищи слово на '+answer[0].toUpperCase()+' · '+answer.length+' букв',opts:[]});
@@ -140,14 +150,20 @@ function mission(l,n){
  if(n===6){const v=w[1];return seq('Мастерская',v[2],v[1].split('|'),v[0],v[0])}
  if(n===7)return proof(a[0],a[1],a[2]);
  if(n===8)return write('Диктант',w[0][2],w[0][0],w[0][0],w[0][1].split('|').join(' · '));
- if(n===9||n===10){const j=n===9?5:8;return {...write('Вставь слово',u[j]+' · '+u[j+2],u[j+1],u[j].replace('___',u[j+1]),u[4]),model:n===9?u[4]:null}}
- if(n===11){const full=u[12][0].toUpperCase()+u[12].slice(1)+([0,2,3,6].includes(l)?'?':'.');return {...write(changes[l],u[11],u[12],full,changeHints[l]),full,action:changes[l]}}
+ if(n===9||n===10){
+ const j=n===9?0:3,modal=['can','cannot'].includes(f[j+1]),rule=modal?canGuide:beGuide;
+ return {...write(modal?'Can или cannot?':'Am, is или are?',f[j]+' · '+f[j+2],f[j+1],f[j].replace('___',f[j+1]),rule),model:n===9&&l===0?beGuide:modal&&l===2?canGuide:null,rule};
+ }
+ if(n===11){
+ const full=f[7],action=full.endsWith('?')?'Задай вопрос':'Сделай отрицание',answer=full.slice(0,-1).toLowerCase();
+ return {...write(action,f[6],answer,full,models[l]),full,action,rule:models[l]};
+ }
  if(n===12)return {...seq(d[0]+' спрашивает',d[1],d[2].split(' '),d[1]),hint:dialogRu[l]};
- if(n===13)return seq('Собери записку',a[6],a[5].split(' '),a[5]);
- if(n===14)return {kind:'speak',title:'Твоя реплика',line:u[13],voice:u[14],hint:u[14],opts:['Я сказал вслух'],answer:'Я сказал вслух'};
+ if(n===13)return seq('Собери записку',f[13],f[12].split(' '),f[12]);
+ if(n===14)return {kind:'speak',title:'Твоя реплика',line:f[9],voice:f[11],hint:f[10],opts:['Я ответил вслух'],answer:'Я ответил вслух'};
  if(n===15)return proof(a[0],a[3],a[4]);
  if(n===16)return write('Вспомни историю',recall[l],u[1],recall[l].replace('___',u[1]),a[0]);
- return write('Пароль портала',u[16],u[l%2],u[15],u[15]);
+ return write('Пароль портала',u[5],u[l%2],u[4],u[4]);
 }
 
 
@@ -184,7 +200,6 @@ function buildWorld(l){
  slab(span*18,505,540,100);
  return {platforms,collectibles,stations,width,portal:{x:span*18+310,y:505}};
 }
-
 </script><script>'use strict';
 const $=s=>document.querySelector(s), main=$('#main'), dialog=$('#dialog'), dc=$('#dialogContent');
 const ASSETS=window.READCRAFT_ASSETS||{biomes:'biomes.png',skies:'skies.png',ranger:'ranger.png',props:'props.png',landscapes:'landscapes.png'};
@@ -214,8 +229,8 @@ function rangerTop(row,frame){return -RANGER_FEET[row][frame]*94/256;}
 async function loadImages(){await Promise.all(Object.entries(ASSETS).map(([k,src])=>new Promise((res,rej)=>{const i=new Image();i.onload=()=>{images[k]=i;res();};i.onerror=rej;i.src=src;})));const cv=document.createElement('canvas');cv.width=images.props.width;cv.height=images.props.height;const ct=cv.getContext('2d',{willReadFrequently:true});ct.drawImage(images.props,0,0);const {data}=ct.getImageData(0,0,cv.width,cv.height);const cw=cv.width/4,ch=cv.height/2;for(let n=0;n<8;n++){const sx=(n%4)*cw,sy=Math.floor(n/4)*ch;let x0=cw,y0=ch,x1=0,y1=0;for(let y=0;y<ch;y++)for(let x=0;x<cw;x++)if(data[((y+sy)*cv.width+x+sx)*4+3]>35){x0=Math.min(x,x0);x1=Math.max(x,x1);y0=Math.min(y,y0);y1=Math.max(y,y1);}propBounds[n]={x:sx+x0,y:sy+y0,w:x1-x0+1,h:y1-y0+1};}}
 function unlocked(l){return Number.isInteger(l)&&l>=0&&l<COURSE.length;}
 function totalDone(){return state.progress.reduce((s,p)=>s+p.station*3+p.round,0);}
-function showMap(){mode='map';game=null;keys={};stopSpeech();$('#hudTitle').textContent='Семь островов. Одно приключение.';main.innerHTML=`<section class="map"><div class="intro"><div class="eyebrow">English quest · 7 островов</div><h1>Английский<br>в пути</h1><p>Выбери остров. Прочитай историю, выполни команды на слух и перескажи историю по-английски.</p><button class="primary" id="start">${totalDone()?'Продолжить путь':'Начать приключение'}</button><div class="session-meta"><span><b>Урок 60 мин</b>выбери 2–3 острова</span><span><b>7 островов</b>6 этапов на каждом</span></div><p class="fine">${totalDone()} из 126 заданий · ${Math.floor(state.seconds/60)} мин в игре<br>Прогресс сохраняется в этом браузере.</p><button id="guide" class="quiet">Как играть · Для родителей</button></div><div class="map-side"><div class="map-heading"><span class="eyebrow">Выбери уровень</span><p>Все 7 островов доступны</p></div><div class="world-list">${COURSE.map((c,i)=>`<button class="world-card ${i===state.level?'active':''} ${!unlocked(i)?'locked':''}" data-world="${i}" ${!unlocked(i)?'disabled':''}><span class="world-num">${state.progress[i].done?'◆':String(i+1).padStart(2,'0')}</span><span><strong>${themes[i]}</strong><small>${c.place}</small><span class="tiny">${state.progress[i].done?'Руна найдена · можно повторить':unlocked(i)?`${state.progress[i].station}/6 остановок · в своём темпе`:'Откроется после предыдущего острова'}</span></span></button>`).join('')}</div><p class="fine">Можно начать с любого острова. Прогресс каждого сохраняется.<br>После третьего и пятого острова — отдых для глаз.</p></div></section>`;$('.map').style.setProperty('--map-image',`url("${ASSETS.landscapes}")`);$('#start').onclick=()=>startLevel(state.level);$('#guide').onclick=()=>showGuide(0);document.querySelectorAll('[data-world]').forEach(b=>b.onclick=()=>startLevel(+b.dataset.world));save();}
-function showGuide(){openModal(modalHeader('Английский в пути','Как играть')+'<div class="modal-copy"><p>Беги вправо стрелками или A и D. Пробел — прыжок. Нажми ещё раз в воздухе для рывка. После приземления рывок заряжается снова.</p><p>Читай записки, находи слова в тексте и собирай фразы. У сундука и таблички нажимай E. Собирай фразы по порядку, пиши под диктовку и отвечай вслух. Для повтора нажми «Слушать». «К заданию» помогает пройти сложный участок.</p><p>На каждом острове 18 заданий. Попробуй сам, потом открой подсказку. В конце перескажи историю в двух фразах. В дневнике открой «Итоги», чтобы увидеть, что повторить. После третьего и пятого сделай перерыв. Голос не записывается. Сравнивай свои ответы с образцом на слух.</p></div>')}
+function showMap(){mode='map';game=null;keys={};stopSpeech();$('#hudTitle').textContent='Семь островов. Одно приключение.';main.innerHTML=`<section class="map"><div class="intro"><div class="eyebrow">English quest · 7 островов</div><h1>Английский<br>в пути</h1><p>Выбери остров. Прочитай историю, выполни команды на слух и ответь на вопрос по-английски.</p><button class="primary" id="start">${totalDone()?'Продолжить путь':'Начать приключение'}</button><div class="session-meta"><span><b>Урок 60 мин</b>выбери 2–3 острова</span><span><b>7 островов</b>6 этапов на каждом</span></div><p class="fine">${totalDone()} из 126 заданий · ${Math.floor(state.seconds/60)} мин в игре<br>Прогресс сохраняется в этом браузере.</p><button id="guide" class="quiet">Как играть · Для родителей</button></div><div class="map-side"><div class="map-heading"><span class="eyebrow">Выбери уровень</span><p>Все 7 островов доступны</p></div><div class="world-list">${COURSE.map((c,i)=>`<button class="world-card ${i===state.level?'active':''} ${!unlocked(i)?'locked':''}" data-world="${i}" ${!unlocked(i)?'disabled':''}><span class="world-num">${state.progress[i].done?'◆':String(i+1).padStart(2,'0')}</span><span><strong>${themes[i]}</strong><small>${c.place}</small><span class="tiny">${state.progress[i].done?'Руна найдена · можно повторить':unlocked(i)?`${state.progress[i].station}/6 остановок · в своём темпе`:'Откроется после предыдущего острова'}</span></span></button>`).join('')}</div><p class="fine">Можно начать с любого острова. Прогресс каждого сохраняется.<br>После третьего и пятого острова — отдых для глаз.</p></div></section>`;$('.map').style.setProperty('--map-image',`url("${ASSETS.landscapes}")`);$('#start').onclick=()=>startLevel(state.level);$('#guide').onclick=()=>showGuide(0);document.querySelectorAll('[data-world]').forEach(b=>b.onclick=()=>startLevel(+b.dataset.world));save();}
+function showGuide(){openModal(modalHeader('Английский в пути','Как играть')+'<div class="modal-copy"><p>Беги вправо стрелками или A и D. Пробел — прыжок. Нажми ещё раз в воздухе для рывка. После приземления рывок заряжается снова.</p><p>Читай записки, находи слова в тексте и собирай фразы. У сундука и таблички нажимай E. Собирай фразы по порядку, пиши под диктовку и отвечай вслух. Для повтора нажми «Слушать». «К заданию» помогает пройти сложный участок.</p><p>На каждом острове 18 заданий. Попробуй сам, потом открой подсказку. Ответь вслух одной фразой. Можно рассказать больше. В дневнике открой «Итоги», чтобы увидеть, что повторить. После третьего и пятого сделай перерыв. Голос не записывается. Сравнивай свои ответы с образцом на слух.</p></div>')}
 function startLevel(l){if(state.progress[l].done){openModal(modalHeader('Руна уже с тобой',COURSE[l].name)+`<div class="modal-copy"><p>Можно пройти остров заново. Его задания начнутся с первой остановки; остальные острова и кристаллы сохранятся.</p></div><div class="modal-actions"><button id="replay" class="primary">Повторить остров</button></div>`);$('#replay').onclick=()=>{state.progress[l]={station:0,round:0,tasks:null,done:false};closeModal();launch(l);};return;}launch(l);}
 function cursor(){const p=state.progress[game.level];return p.station*3+p.round}
 function launch(l){
@@ -261,7 +276,7 @@ function prepare(){
  $('#act').textContent=s?'Слушать':'Войти';$('#skipWalk').textContent=s?'К заданию':'К порталу';
  if(s){
  const next=['Двойной прыжок даёт рывок в воздухе','Впереди собери фразу по-английски','Впереди прочитай маршрут','Впереди послушай команду и выполни её','Впереди собери фразу на слух','Впереди доставь посылку по инструкции','Впереди собери английское слово','Впереди найди слово в рассказе','Впереди послушай и напиши слово','Впереди вставь слово в пропуск','Впереди вставь слово в пропуск','Впереди вставь слово в пропуск','Впереди собери ответ на вопрос','Впереди собери фразу по-английски','Впереди скажи свою фразу вслух','Впереди найди ответ в рассказе','Впереди вспомни слово из рассказа','Впереди разгадай загадку на слух'];
- $('#brief').innerHTML='<strong>Беги вправо → или нажми «К заданию»</strong><div>'+(n===0?'Цель · прочитай историю и расскажи о ней по-английски':n===11?'Впереди измени целое предложение':n===14?'Впереди перескажи историю в двух фразах':next[n])+'</div>';
+ $('#brief').innerHTML='<strong>Беги вправо → или нажми «К заданию»</strong><div>'+(n===0?'Цель · прочитай историю и расскажи о ней по-английски':n===11?'Впереди измени целое предложение':n===14?'Впереди ответь вслух на вопрос по истории':next[n])+'</div>';
  }
 }
 function feedback(t,fail=false){const a=$('#echo');a.textContent=t;a.className=fail?'bad':'good';clearTimeout(feedback.timer);feedback.timer=setTimeout(()=>a.hidden=true,3200);a.hidden=false}
@@ -274,9 +289,9 @@ function activate(){
  if(['seq','write'].includes(t.kind)){g.reveal=true;$('#tip').textContent='Ответ'}if(t.word)markWeak(t.word)};
  g.reveal=false;
  if(t.kind==='speak'){
- $('#note').textContent='Ответь вслух по-английски в 2–3 фразах. Сравни с образцом.';
- $('#repeat').textContent='Послушать пример';$('#tip').textContent='Вспомнить текст';
- $('#tip').onclick=()=>$('#note').textContent=tales[g.level][0];
+ $('#note').textContent='Ответь одной фразой по-английски. Если хочешь, добавь ещё одну.';
+ $('#repeat').textContent='Послушать пример';$('#tip').textContent='Начало фразы';
+ $('#tip').onclick=()=>{$('#note').textContent=g.reveal?tales[g.level][0]:t.hint;g.reveal=!g.reveal;$('#tip').textContent=g.reveal?'Вспомнить текст':'Начало фразы'};
  }
  if(t.kind==='proof'){
  const html=t.text.split(' ').map((word,i)=>'<button class="ink" data-read="'+i+'">'+esc(word)+'</button>').join(' ');
@@ -299,12 +314,12 @@ function activate(){
  if(t.kind==='write'){$('#paths').innerHTML='<form id="spell"><input aria-label="Ответ по-английски" placeholder="Напиши слово" lang="en" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="60"><button>Проверить</button></form>';$('#spell').onsubmit=e=>{e.preventDefault();const raw=$('#spell input').value;
  if(/[а-яё]/i.test(raw)){$('#note').textContent='Переключи клавиатуру на английский язык';return}
  const clean=raw.trim().toLowerCase().replace(/[.?!]+$/,'').replace(/\s+/g,' ').trim();
- if(clean)choose(clean==='can’t'||clean==="can't"?'cannot':clean)};$('#spell input').onfocus=()=>keys={}}
+ if(clean)choose(clean.replace(/\bcan['’]t\b/g,'cannot').replace(/\bisn['’]t\b/g,'is not').replace(/\baren['’]t\b/g,'are not'))};$('#spell input').onfocus=()=>keys={}}
  else {$('#paths').innerHTML=t.opts.map((a,i)=>`<button data-option="${i}"><small>${i+1}</small>${esc(a)}</button>`).join('');document.querySelectorAll('[data-option]').forEach(b=>b.onclick=()=>choose(t.opts[+b.dataset.option],b))}
  if(t.kind==='write'){
  const field=$('#spell input');field.placeholder=t.full?'Напиши всю фразу':'Введи слово';
  if(t.full){field.classList?.add('long');field.setAttribute?.('aria-label','Предложение по-английски')}
- $('#note').textContent=t.full?t.action+' и напиши всю фразу по-английски':cursor()===8?'Послушай и напиши слово по-английски':'Впиши одно английское слово вместо пропуска';
+ $('#note').textContent=t.full?t.action+' и напиши всю фразу. В подсказке есть пример.':cursor()===8?'Послушай и напиши слово по-английски':'Впиши одно английское слово вместо пропуска';
  if(t.model)$('.message').insertAdjacentHTML('afterbegin','<div class="guide">'+esc(t.model)+'</div>');
  if(cursor()===17)$('#note').textContent='Послушай и впиши одно слово без артикля. Подсказка покажет текст.';
  }
@@ -330,7 +345,7 @@ function choose(value,b){
  const g=game;if(!g?.active||(g.task.kind==='route'&&g.routeIndex!==g.task.steps.length)||b?.disabled||dialog.open||g.task.kind==='move'&&g.actions<g.task.count)return;
  const t=g.task,n=cursor(),p=state.progress[g.level],expected=t.kind==='seq'?t.answer[g.selected.length]:t.answer;
  if(value!==expected){g.wrong=true;g.errors++;(p.retry??={})[n]=true;save();
- if(t.kind==='seq'||t.kind==='proof'||g.errors>1)flagHelp();if(t.word)markWeak(t.word);$('#note').textContent=t.kind==='seq'?'Следующая часть · '+expected:t.kind==='write'?(g.errors>1?(t.full||'Начни с '+expected[0].toUpperCase()+' · '+expected.length+' букв. Нажми «Подсказка».'):'Попробуй ещё раз или открой подсказку'):t.hint||'Послушай ещё раз';if(b){b.classList.add('miss');setTimeout(()=>b.classList.remove('miss'),450)}return}
+ if(t.kind==='seq'||t.kind==='proof'||g.errors>1)flagHelp();if(t.word)markWeak(t.word);$('#note').textContent=t.kind==='seq'?'Следующая часть · '+expected:t.kind==='write'?(g.errors>1?(g.errors===2&&t.rule?t.rule:t.full||'Начни с '+expected[0].toUpperCase()+' · '+expected.length+' букв. Нажми «Подсказка».'):'Попробуй ещё раз или открой подсказку'):t.hint||'Послушай ещё раз';if(b){b.classList.add('miss');setTimeout(()=>b.classList.remove('miss'),450)}return}
  if(t.kind==='seq'){g.selected.push(value);b.disabled=true;$('#built').textContent=g.selected.join(t.word?'':' ');if(g.selected.length<t.answer.length){$('#note').textContent='Продолжай · '+g.selected.length+' / '+t.answer.length;return}}
  if(t.kind==='move')g.world.collectibles=g.world.collectibles.filter(c=>!c.temporary);const phrase=n===12?t.answer.join(' '):t.kind==='proof'||n===17?value:t.kind==='write'&&n===16?t.answer:t.voice;
  if(t.kind!=='move'&&t.kind!=='route')speak(phrase);
